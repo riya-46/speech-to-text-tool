@@ -1,0 +1,19 @@
+ITIGNORE
+# Virtual environment
+venv/
+ 
+# Python cache
+__pycache__/
+*.pyc
+ 
+# OS files
+.DS_Store
+Thumbs.db
+ 
+# Temporary files created by the script
+*_converted.wav
+_chunk_temp*.wav
+ 
+# Output transcripts (remove this line if you DO want to track transcripts)
+transcript.txt
+ 

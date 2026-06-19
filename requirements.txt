@@ -1,0 +1,5 @@
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+
+# Optional, only needed if you use the offline engine (-e sphinx):
+# pocketsphinx>=5.0.0
